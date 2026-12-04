@@ -1,9 +1,20 @@
 # UninstallSmith 软件卸载助手
 
+[![Latest release](https://img.shields.io/github/v/release/kimyt46/UninstallSmith)](https://github.com/kimyt46/UninstallSmith/releases/latest)
+
 一个独立的 Windows 软件卸载 / 残留清理 / 安装监控工具，功能参考了 Geek Uninstaller 的公开行为，
 但**没有使用其代码、图标、翻译或任何资源**，全部为重新实现。
 
 > 本项目为个人独立开源项目，与任何同名商业软件无关。
+
+## 下载
+
+从 [Releases](https://github.com/kimyt46/UninstallSmith/releases/latest) 下载最新版本：
+
+- **自包含版（推荐）**：无需安装 .NET 运行时，体积较大
+- **框架依赖版**：体积较小，需要 [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0)
+
+下载后可使用 `SHA256SUMS.txt` 校验文件哈希。
 
 ## 功能
 
