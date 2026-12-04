@@ -1,0 +1,14 @@
+# Build output
+bin/
+obj/
+publish/
+.vs/
+*.user
+*.suo
+*.pdb
+
+# Local test / runtime artifacts
+final-list.csv
+test-list*.csv
+installed-programs-*.csv
+snapshot-*.json

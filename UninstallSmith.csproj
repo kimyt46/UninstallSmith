@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationDefaultFont>Microsoft YaHei UI, 9pt</ApplicationDefaultFont>
+    <Version>1.0.0</Version>
+    <Product>UninstallSmith</Product>
+    <AssemblyTitle>UninstallSmith 软件卸载助手</AssemblyTitle>
+    <Description>独立的 Windows 软件卸载与残留清理工具</Description>
+  </PropertyGroup>
+
+</Project>
